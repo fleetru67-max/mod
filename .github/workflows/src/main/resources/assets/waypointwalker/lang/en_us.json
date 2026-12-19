@@ -1,0 +1,7 @@
+{
+  "key.category.waypointwalker.main": "Waypoint Walker",
+  "key.waypointwalker.add": "Поставить точку",
+  "key.waypointwalker.remove": "Удалить точку",
+  "key.waypointwalker.toggle": "Старт/стоп ходьбы",
+  "key.waypointwalker.loop": "Режим по кругу вкл/выкл"
+}
